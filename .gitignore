@@ -1,0 +1,11 @@
+# Ignorar logs do Airflow
+logs/
+
+# Ignorar dados extraídos (boa prática)
+data/
+
+# Ignorar arquivos temporários do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
